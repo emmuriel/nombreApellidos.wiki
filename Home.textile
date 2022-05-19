@@ -7,4 +7,4 @@ etc, etc, etc
 
 Puedes consultar aquí la "Guía de ejecución":https://github.com/emmuriel/nombreApellidos/wiki/Guia-de-ejecuci%C3%B3n
  
-Puedes consultar aquí la 
+Puedes consultar aquí la "Guía de usuarios":https://github.com/emmuriel/nombreApellidos/wiki/Gu%C3%ADa-pa-usuarios 
