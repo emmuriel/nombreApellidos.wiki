@@ -5,6 +5,6 @@ Guía para la instalación:
 Descarga el zip del repositorio en tu máquina local
 etc, etc, etc
 
-Puedes consultar aquí la Guía para la ejecución
+Puedes consultar aquí la "Guía de ejecución":https://github.com/emmuriel/nombreApellidos/wiki/Guia-de-ejecuci%C3%B3n
  
-Puedes consultar aquí la Guía de Usuario Guía de usuario
+Puedes consultar aquí la 
