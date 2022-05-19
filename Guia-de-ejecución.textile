@@ -1,0 +1,10 @@
+Bienvenido a la guía de Ejecución 
+
+Para el ejecutar la aplicación debes seguir los siguientes pasos:
+1-blablabla
+2-blablabla
+3-blablabla
+
+Para + info
+"Guia de instalacion":https://github.com/emmuriel/nombreApellidos/wiki/Gu%C3%ADa-de-Instalacion
+"Guía de Usuario":https://github.com/emmuriel/nombreApellidos/wiki/Gu%C3%ADa-pa-usuarios
