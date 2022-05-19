@@ -1,0 +1,10 @@
+Welcome to the nombreApellidos wiki!
+
+Guía para la instalación:
+
+Descarga el zip del repositorio en tu máquina local
+etc, etc, etc
+
+Puedes consultar aquí la Guía para la ejecución
+ 
+Puedes consultar aquí la Guía de Usuario Guía de usuario
