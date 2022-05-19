@@ -1,0 +1,11 @@
+Bienvenido a la guía de Usuario 
+Bienvenido a la guía de usuario! 
+
+Primeros pasos:
+1-blablabla
+2-blablabla
+3-blablabla
+
+Para + info
+"Guia de instalacion":https://github.com/emmuriel/nombreApellidos/wiki/Gu%C3%ADa-de-Instalacion
+"Guia de ejecucion":https://github.com/emmuriel/nombreApellidos/wiki/Guia-de-ejecuci%C3%B3n
